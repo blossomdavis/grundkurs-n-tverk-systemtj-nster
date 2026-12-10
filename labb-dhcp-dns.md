@@ -1,3 +1,5 @@
+# Labb om DHCP och DNS
+
 Labbövning 1: Installation och konfiguration av DHCP-server på Linux (isc-dhcp-server / kea-dhcp4)
 
 I den här övningen installerar och konfigurerar du en DHCP-server i din Linux-miljö (Ubuntu/Debian). (Obs: Kör detta endast i ditt isolerade labbnätverk så att du inte stör skolans eller hemmets ordinarie nätverk!)
